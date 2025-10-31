@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - BumpSync</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #F4716A;
+            --primary-light: #FFB6C1;
+            --primary-pale: #FFE5E2;
+            --accent: #A78BFA;
+            --dark: #4A5568;
+            --light: #FAF7F5;
+            --text: #4A5568;
+            --white: #FFFFFF;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --radius: 16px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #FFF9FB 0%, #FFF0F2 100%);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 40px 0;
+            border-radius: 0 0 40px 40px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,186.7C384,213,480,235,576,213.3C672,192,768,128,864,128C960,128,1056,192,1152,192C1248,192,1344,128,1392,96L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            margin-right: 25px;
+        }
+        
+        .logo {
+            width: 90px;
+            height: 90px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            margin-right: 20px;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo img {
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+        }
+        
+        .app-info h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .app-info p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+        
+        /* Main Content */
+        .content-wrapper {
+            display: flex;
+            gap: 40px;
+            margin: 50px 0;
+        }
+        
+        /* Sidebar Navigation */
+        .sidebar {
+            flex: 0 0 280px;
+            position: sticky;
+            top: 30px;
+            height: fit-content;
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 25px;
+        }
+        
+        .sidebar h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .sidebar h3 i {
+            margin-right: 10px;
+        }
+        
+        .nav-links {
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-bottom: 12px;
+        }
+        
+        .nav-links a {
+            display: block;
+            padding: 12px 15px;
+            color: var(--dark);
+            text-decoration: none;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .nav-links a:hover, .nav-links a.active {
+            background: var(--primary-pale);
+            color: var(--primary);
+            transform: translateX(5px);
+        }
+        
+        .nav-links a i {
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+        
+        /* Main Content */
+        .main-content {
+            flex: 1;
+        }
+        
+        .page-header {
+            margin-bottom: 30px;
+        }
+        
+        .page-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .page-header h1 i {
+            margin-right: 15px;
+        }
+        
+        .page-header p {
+            font-size: 1.1rem;
+            color: var(--dark);
+        }
+        
+        /* Policy Sections */
+        .policy-section {
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid var(--primary);
+        }
+        
+        .policy-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .policy-section h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.6rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .policy-section h2 i {
+            margin-right: 12px;
+            background: var(--primary-pale);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .policy-section h3 {
+            color: var(--accent);
+            margin: 25px 0 15px;
+            font-size: 1.3rem;
+        }
+        
+        .policy-section p {
+            margin-bottom: 15px;
+        }
+        
+        .policy-section ul, .policy-section ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .policy-section li {
+            margin-bottom: 10px;
+            position: relative;
+            padding-left: 10px;
+        }
+        
+        .policy-section li::before {
+            content: "•";
+            color: var(--primary);
+            font-weight: bold;
+            position: absolute;
+            left: -15px;
+        }
+        
+        .highlight-box {
+            background: var(--primary-pale);
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid var(--primary);
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .data-table th {
+            background: var(--primary);
+            color: white;
+            text-align: left;
+            padding: 15px;
+            font-weight: 600;
+        }
+        
+        .data-table td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .data-table tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+        
+        .data-table tr:hover {
+            background: var(--primary-pale);
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 40px;
+            border-radius: var(--radius);
+            text-align: center;
+            margin: 50px 0;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-section h2 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+        
+        .contact-section p {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-radius: 40px 40px 0 0;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .footer-logo img {
+            width: 40px;
+            height: 40px;
+            margin-right: 15px;
+        }
+        
+        .footer-logo span {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 30px;
+            margin: 20px 0;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary-light);
+        }
+        
+        .copyright {
+            margin-top: 20px;
+            opacity: 0.8;
+        }
+        
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            z-index: 100;
+        }
+        
+        .back-to-top:hover {
+            background: var(--accent);
+            transform: translateY(-5px);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .content-wrapper {
+                flex-direction: column;
+            }
+            
+            .sidebar {
+                position: static;
+                margin-bottom: 30px;
+            }
+            
+            .app-info h1 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .logo-container {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+            
+            .app-info h1 {
+                font-size: 2.2rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+        
+        /* Animation for sections when they come into view */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-section {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-container">
+                    <div class="logo">
+                        <img src="bumpsync_logo.png" alt="BumpSync Logo">
+                    </div>
+                </div>
+                <div class="app-info">
+                    <h1>BumpSync</h1>
+                    <p>Your Pregnancy & Women's Health Companion</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="content-wrapper">
+            <!-- Sidebar Navigation -->
+            <aside class="sidebar">
+                <h3><i class="fas fa-file-contract"></i> Policy Sections</h3>
+                <ul class="nav-links">
+                    <li><a href="#information-collected" class="active"><i class="fas fa-database"></i> Information Collected</a></li>
+                    <li><a href="#data-usage"><i class="fas fa-chart-line"></i> How We Use Data</a></li>
+                    <li><a href="#data-storage"><i class="fas fa-hdd"></i> Data Storage</a></li>
+                    <li><a href="#third-party"><i class="fas fa-share-alt"></i> Third-Party Services</a></li>
+                    <li><a href="#your-rights"><i class="fas fa-user-shield"></i> Your Rights</a></li>
+                    <li><a href="#children-privacy"><i class="fas fa-child"></i> Children's Privacy</a></li>
+                    <li><a href="#policy-changes"><i class="fas fa-sync-alt"></i> Policy Changes</a></li>
+                </ul>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="main-content">
+                <div class="page-header">
+                    <h1><i class="fas fa-user-secret"></i> Privacy Policy</h1>
+                    <p>Last updated: <strong>November 1, 2025</strong></p>
+                </div>
+
+                <!-- Introduction -->
+                <section class="policy-section animate-section" id="introduction">
+                    <p>Welcome to BumpSync, developed by <strong>Waysol</strong>. We are committed to protecting your privacy and ensuring you have a positive experience while using our application. This Privacy Policy explains how we collect, use, and safeguard your information when you use our BumpSync mobile application.</p>
+                    
+                    <div class="highlight-box">
+                        <p><i class="fas fa-info-circle"></i> <strong>Important:</strong> By using BumpSync, you consent to the data practices described in this policy. If you do not agree with the terms of this Privacy Policy, please do not access the application.</p>
+                    </div>
+                </section>
+
+                <!-- Information Collected -->
+                <section class="policy-section animate-section" id="information-collected">
+                    <h2><i class="fas fa-database"></i> 1. Information We Collect</h2>
+                    
+                    <p>BumpSync collects the following types of information to provide you with personalized health tracking services:</p>
+                    
+                    <h3>Personal Health Information</h3>
+                    <ul>
+                        <li><strong>Menstrual cycle data:</strong> Period start and end dates, cycle length, symptoms</li>
+                        <li><strong>Pregnancy data:</strong> Due date, pregnancy symptoms, weight tracking</li>
+                        <li><strong>Health metrics:</strong> Blood pressure, heart rate, weight measurements</li>
+                        <li><strong>Contraction tracking:</strong> Timing, duration, and intensity of contractions</li>
+                        <li><strong>Appointment information:</strong> Doctor visits, medical appointments</li>
+                        <li><strong>Medication reminders:</strong> Prescription schedules and reminders</li>
+                    </ul>
+                    
+                    <h3>Device and Technical Information</h3>
+                    <ul>
+                        <li>Device type and operating system</li>
+                        <li>App usage statistics and crash reports</li>
+                        <li>Notification permissions and preferences</li>
+                    </ul>
+                </section>
+
+                <!-- How We Use Data -->
+                <section class="policy-section animate-section" id="data-usage">
+                    <h2><i class="fas fa-chart-line"></i> 2. How We Use Your Information</h2>
+                    
+                    <p>We use the information we collect for the following purposes:</p>
+                    
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Purpose</th>
+                                <th>Examples</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Provide Core Functionality</td>
+                                <td>Period tracking, pregnancy monitoring, contraction timing, appointment reminders</td>
+                            </tr>
+                            <tr>
+                                <td>Personalize Your Experience</td>
+                                <td>Customized insights, health trend analysis, predictive notifications</td>
+                            </tr>
+                            <tr>
+                                <td>Send Notifications</td>
+                                <td>Medication reminders, appointment alerts, period predictions</td>
+                            </tr>
+                            <tr>
+                                <td>Improve Our Services</td>
+                                <td>Analyze usage patterns, fix bugs, develop new features</td>
+                            </tr>
+                            <tr>
+                                <td>Legal Compliance</td>
+                                <td>Comply with applicable laws and regulations</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Data Storage -->
+                <section class="policy-section animate-section" id="data-storage">
+                    <h2><i class="fas fa-hdd"></i> 3. Data Storage and Security</h2>
+                    
+                    <h3>Local Storage</h3>
+                    <p>All your health data is stored locally on your device using SQLite database. This means your sensitive information remains on your device and is not transmitted to external servers.</p>
+                    
+                    <h3>Data Security</h3>
+                    <p>While we don't use data encryption, your data is stored in the app's private storage, which is sandboxed from other apps on your device. This provides a basic level of protection for your information.</p>
+                    
+                    <h3>Data Retention</h3>
+                    <p>We retain your personal information only for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required or permitted by law.</p>
+                </section>
+
+                <!-- Third-Party Services -->
+                <section class="policy-section animate-section" id="third-party">
+                    <h2><i class="fas fa-share-alt"></i> 4. Third-Party Services</h2>
+                    
+                    <p>BumpSync may use third-party services that collect information used to identify you. These services include:</p>
+                    
+                    <ul>
+                        <li><strong>Google Firebase:</strong> For app analytics and crash reporting</li>
+                        <li><strong>Notification Services:</strong> To deliver timely reminders and alerts</li>
+                    </ul>
+                    
+                    <p>We carefully select third-party providers who demonstrate a commitment to user privacy and data security.</p>
+                </section>
+
+                <!-- Your Rights -->
+                <section class="policy-section animate-section" id="your-rights">
+                    <h2><i class="fas fa-user-shield"></i> 5. Your Rights and Choices</h2>
+                    
+                    <p>You have the following rights regarding your personal information:</p>
+                    
+                    <ul>
+                        <li><strong>Access:</strong> You can view all the data stored in the app through the app's interface</li>
+                        <li><strong>Correction:</strong> You can edit or update your health information at any time</li>
+                        <li><strong>Deletion:</strong> You can delete specific records or your entire account data</li>
+                        <li><strong>Notification Control:</strong> You can manage notification permissions in your device settings</li>
+                    </ul>
+                    
+                    <p>To exercise any of these rights, please use the in-app settings or contact us directly at <strong>arssoftware1@gmail.com</strong>.</p>
+                </section>
+
+                <!-- Children's Privacy -->
+                <section class="policy-section animate-section" id="children-privacy">
+                    <h2><i class="fas fa-child"></i> 6. Children's Privacy</h2>
+                    
+                    <p>BumpSync is not intended for use by individuals under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected personal information from a child under 13, we will take steps to delete such information from our files as soon as possible.</p>
+                </section>
+
+                <!-- Policy Changes -->
+                <section class="policy-section animate-section" id="policy-changes">
+                    <h2><i class="fas fa-sync-alt"></i> 7. Changes to This Privacy Policy</h2>
+                    
+                    <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top of this Privacy Policy.</p>
+                    
+                    <p>You are advised to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.</p>
+                </section>
+
+                <!-- Contact Section -->
+                <div class="contact-section">
+                    <h2>Contact Us</h2>
+                    <p>If you have any questions or concerns about this Privacy Policy or our data practices, please don't hesitate to contact us:</p>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-building"></i>
+                            <span>Waysol</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>arssoftware1@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="bumpsync_logo.png" alt="BumpSync Logo">
+                    <span>BumpSync</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Support</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+                <p class="copyright">&copy; 2025 Waysol. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script>
+        // Back to top button functionality
+        document.querySelector('.back-to-top').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Show/hide back to top button based on scroll position
+        window.addEventListener('scroll', function() {
+            const backToTopButton = document.querySelector('.back-to-top');
+            if (window.pageYOffset > 300) {
+                backToTopButton.style.display = 'flex';
+            } else {
+                backToTopButton.style.display = 'none';
+            }
+        });
+        
+        // Update active navigation link based on scroll position
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.policy-section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.scrollY >= (sectionTop - 200)) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').substring(1) === currentSection) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Animation for sections when they come into view
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-section');
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.policy-section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
